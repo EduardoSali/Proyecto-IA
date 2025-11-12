@@ -1,0 +1,113 @@
+.sobre-container {
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+  background-color: #0b0b0b;
+  color: #f1f1f1;
+  min-height: 100vh;
+  padding: 50px 20px;
+}
+
+.sobre-container h1 {
+  font-size: 2.5rem;
+  color: #00ff7f;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 0 0 15px #00ff7f;
+}
+
+.intro {
+  font-size: 18px;
+  color: #ccc;
+  max-width: 750px;
+  margin: 0 auto 50px auto;
+  line-height: 1.7;
+}
+
+.equipo {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.miembro {
+  background-color: #111;
+  border: 2px solid #00ff7f;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #00ff7f55;
+  padding: 25px;
+  width: 230px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.miembro:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00ff7f;
+}
+
+.avatar {
+  background-color: #0b0b0b;
+  color: #00ff7f;
+  border: 2px solid #00ff7f;
+  border-radius: 50%;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0 auto 15px auto;
+  box-shadow: 0 0 15px #00ff7f55;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.miembro:hover .avatar {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #00ff7f;
+}
+
+.miembro h3 {
+  margin: 10px 0;
+  color: #00ff7f;
+  font-size: 18px;
+}
+
+.miembro p {
+  color: #ccc;
+  font-size: 15px;
+}
+
+.btn-frase {
+  background-color: #00ff7f;
+  color: #0b0b0b;
+  border: none;
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+.btn-frase:hover {
+  background-color: #00e673;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00ff7f88;
+}
+
+.frase {
+  margin-top: 30px;
+  font-size: 17px;
+  color: #00ff7f;
+  font-style: italic;
+  text-shadow: 0 0 10px #00ff7f55;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

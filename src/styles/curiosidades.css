@@ -1,0 +1,77 @@
+.curiosidades-container {
+  font-family: 'Courier New', monospace;
+  text-align: center;
+  background-color: #0a0f0a;
+  color: #00ff99;
+  min-height: 100vh;
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.curiosidades-container h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #00ff88;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.intro {
+  font-size: 18px;
+  color: #aaffcc;
+  max-width: 700px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.btn-curiosidad {
+  background-color: transparent;
+  border: 2px solid #00ff99;
+  color: #00ff99;
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  padding: 12px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-curiosidad:hover {
+  background-color: #00ff99;
+  color: #0a0f0a;
+  box-shadow: 0 0 15px #00ff99;
+  transform: scale(1.05);
+}
+
+.curiosidad-box {
+  margin-top: 40px;
+  background-color: rgba(0, 255, 153, 0.1);
+  border: 1px solid #00ff99;
+  border-radius: 10px;
+  padding: 25px;
+  max-width: 700px;
+  box-shadow: 0 0 15px rgba(0, 255, 128, 0.2);
+  animation: fadeIn 0.5s ease;
+}
+
+.curiosidad-box p {
+  font-size: 17px;
+  color: #baffd1;
+  line-height: 1.5;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

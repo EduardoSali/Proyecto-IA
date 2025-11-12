@@ -1,0 +1,54 @@
+.navbar {
+  background-color: #0a0f0a;
+  width: 100%;
+  padding: 1rem 0;
+  border-bottom: 2px solid #00ff88;
+  box-shadow: 0 0 10px rgba(0, 255, 128, 0.2);
+  text-align: center;
+}
+
+.navbar-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-list li {
+  cursor: pointer;
+  color: #00ff99;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar-list li::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #00ff99;
+  transition: width 0.3s ease;
+}
+
+.navbar-list li:hover {
+  color: #00ffaa;
+  text-shadow: 0 0 10px #00ffaa;
+  transform: scale(1.1);
+}
+
+.navbar-list li:hover::after {
+  width: 100%;
+}
+
+.navbar-list li:active {
+  transform: scale(0.95);
+  color: #00ff66;
+}
